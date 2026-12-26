@@ -36,8 +36,8 @@
 ## Projects
 
 <div align="center">
+  <a href="https://coldmail-bg-ia-labtracker.vercel.app"><img width="376" src="assets/coldmail.svg" alt="Coldmail, B2B email SaaS in production with 3 paying clients. Next.js, NestJS, PostgreSQL" /></a>
   <a href="https://ia-agent-tech-for-humans-frontend.vercel.app/"><img width="376" src="assets/banco-agil.svg" alt="Banco Ágil, AI assistant for a fictional bank. Python, FastAPI, Next.js. Open the live demo" /></a>
-  <a href="https://bt-barber.vercel.app/"><img width="376" src="assets/bt-barber.svg" alt="BT Barber, SaaS for barbershops with payments. Next.js, PostgreSQL, Stripe. Open the live demo" /></a>
 </div>
 
 ## My Skills
