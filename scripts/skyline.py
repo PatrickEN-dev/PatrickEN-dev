@@ -1,18 +1,24 @@
 """Draws the last year of GitHub contributions as a 3D skyline (animated SVG).
 
 Runs in GitHub Actions with only the Python standard library:
-    GITHUB_TOKEN=... python scripts/skyline.py PatrickEN-dev dist/skyline.svg
+    GITHUB_TOKEN=... python scripts/skyline.py PatrickEN-dev dist
+writes dist/contributions.svg (dark theme) and dist/contributions-light.svg
 """
 import json, os, sys, urllib.request
 
-W, H = 760, 306
+W, H = 760, 296
 WEEK, DAY = (11.7, 2.55), (-8.6, 5.6)      # screen step for one week / one day
 ORIGIN = (98, 104)
 TALLEST = 96
 # (top, left side, right side) from quiet to busy days
-SHADES = [("#1b2430", "#131a23", "#161e28"), ("#0f6b2f", "#08401b", "#0b5223"),
-          ("#12913d", "#0a5524", "#0e6f2f"), ("#1fc254", "#0f7431", "#159441"),
-          ("#4dff7c", "#1c9c43", "#2bc75b")]
+THEMES = {
+    "": {"text": "#e6edf3", "muted": "#8b949e", "shades": [
+        ("#1c222b", "#151a21", "#181e26"), ("#35506f", "#1f3044", "#294059"), ("#4474a8", "#294766", "#355c87"),
+        ("#5f9ade", "#38608c", "#4a7cb5"), ("#b0d4ff", "#6293c9", "#86b6ec")]},
+    "-light": {"text": "#1f2328", "muted": "#59636e", "shades": [
+        ("#eef1f4", "#dde2e8", "#e5e9ee"), ("#c3d9f2", "#94b3d6", "#abc6e5"), ("#8dbaea", "#5f8dbf", "#76a4d6"),
+        ("#4f8fd6", "#2f649f", "#3f7aba"), ("#1f5fae", "#113d75", "#184f93")]},
+}
 
 
 def fetch(login, token):
@@ -35,7 +41,8 @@ def pts(*p):
     return " ".join(f"{x:.1f},{y:.1f}" for x, y in p)
 
 
-def draw(total, weeks):
+def draw(total, weeks, theme=""):
+    t = THEMES[theme]
     peak = max(max(w) for w in weeks) or 1
     out = []
     for wi, week in enumerate(weeks):
@@ -49,7 +56,7 @@ def draw(total, weeks):
             c = (b[0] + DAY[0] * g, b[1] + DAY[1] * g)       # front
             d = (x + DAY[0] * g, y + DAY[1] * g)             # left
             h = 2 if n == 0 else 9 + (TALLEST - 9) * (min(n, peak) / peak) ** .55
-            top, left, right = SHADES[level(n)]
+            top, left, right = t["shades"][level(n)]
             up = lambda p, k=h: (p[0], p[1] - k)
             faces = [(left, lambda k: pts(up(d, k), up(c, k), c, d)),
                      (right, lambda k: pts(up(c, k), up(b, k), b, c)),
@@ -64,20 +71,19 @@ def draw(total, weeks):
                                  f'calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></polygon>')
         shine = f'<animate attributeName="opacity" values="1;1;.45;1;1" keyTimes="0;{.02+wi/90:.3f};{.05+wi/90:.3f};{.09+wi/90:.3f};1" dur="9s" begin="3s" repeatCount="indefinite"/>'
         out.append(f"<g>{shine}{''.join(cells)}</g>")
-    font = 'font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"'
+    font = 'font-family="Inter,-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"'
     label = f"{total} contributions in the last year"
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{label}">'
-            f"<title>{label}</title>"
-            f'<rect x=".75" y=".75" width="{W-1.5}" height="{H-1.5}" rx="12" fill="#0d1117" stroke="#1f6f35" stroke-width="1.5"/>'
-            f'{"".join(out)}'
-            f'<text x="34" y="{H-52}" {font} font-size="30" font-weight="700" fill="#00ff41">{total}</text>'
-            f'<text x="34" y="{H-28}" {font} font-size="15" fill="#8b949e">contributions in the last year</text></svg>')
+            f"<title>{label}</title>{''.join(out)}"
+            f'<text x="24" y="{H-44}" {font} font-size="30" font-weight="600" fill="{t["text"]}">{total}</text>'
+            f'<text x="24" y="{H-22}" {font} font-size="14" fill="{t["muted"]}">contributions in the last year</text></svg>')
 
 
 if __name__ == "__main__":
-    login, path = sys.argv[1], sys.argv[2]
+    login, folder = sys.argv[1], sys.argv[2]
     total, weeks = fetch(login, os.environ["GITHUB_TOKEN"])
-    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
-    with open(path, "w") as f:
-        f.write(draw(total, weeks))
+    os.makedirs(folder, exist_ok=True)
+    for theme in THEMES:
+        with open(f"{folder}/contributions{theme}.svg", "w") as f:
+            f.write(draw(total, weeks, theme))
     print(f"{total} contributions, {len(weeks)} weeks")

@@ -76,11 +76,11 @@ Remote from Brazil (UTC-3), with full overlap with US Eastern hours.
 ## My Year on GitHub
 
 <div align="center">
-  <img width="760" src="https://raw.githubusercontent.com/PatrickEN-dev/PatrickEN-dev/output/skyline.svg" alt="3D skyline of my GitHub contributions in the last year" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PatrickEN-dev/PatrickEN-dev/output/contributions-light.svg"><img width="760" src="https://raw.githubusercontent.com/PatrickEN-dev/PatrickEN-dev/output/contributions.svg" alt="3D skyline of my GitHub contributions in the last year"></picture>
 </div>
 
 <br>
 
-<img width="100%" src="assets/footer.svg" alt="" />
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/outro-light.svg"><img width="100%" src="assets/outro.svg" alt=""></picture>
 
 <!-- 3D ideas inspired by github.com/beydemirfurkan/awesome-github-profile (MIT) -->
