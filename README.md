@@ -2,10 +2,13 @@
 
 <br>
 
-💼 Full Stack Engineer on a **US payments team**, working remotely from Brazil.
+💼 Full Stack Engineer with **4 years** in fintech and SaaS, now on a **US payments team**.
 <br>
 <br>
-🛠️ Deep roots in backend engineering. I care about clean boundaries, solid contracts and systems that are built to last.
+🌎 Remote from Brazil (UTC-3), with full overlap with **US Eastern hours**.
+<br>
+<br>
+🛠️ Deep roots in backend: clean boundaries, solid contracts and systems that are built to last.
 <br>
 <br>
 🤖 Also building **AI agents** with LangGraph and RAG.
@@ -24,13 +27,20 @@
 
 #
 
-## My Skills
+## Results
 
 <div align="center">
-  <img width="760" src="assets/card.svg" alt="Full Stack Engineer. Infra cost -93%. Payment confirmation from 5s to 0.9s. Deploy and tests from 1h to 28 min. CRM with 200+ client companies. AI agents with LangGraph and RAG." />
+  <img width="760" src="assets/results.svg" alt="Fintech infrastructure cost, team of 3: -93%. Payment confirmation time: 5s to 0.9s. Test and deploy pipeline: 1h to 28 min. Companies on the CRM I helped build: 200+. Automated tests in my AI banking demo: 292." />
 </div>
 
-<br>
+## Projects
+
+<div align="center">
+  <a href="https://ia-agent-tech-for-humans-frontend.vercel.app/"><img width="376" src="assets/banco-agil.svg" alt="Banco Ágil, AI assistant for a fictional bank. Python, FastAPI, Next.js. Open the live demo" /></a>
+  <a href="https://bt-barber.vercel.app/"><img width="376" src="assets/bt-barber.svg" alt="BT Barber, SaaS for barbershops with payments. Next.js, PostgreSQL, Stripe. Open the live demo" /></a>
+</div>
+
+## My Skills
 
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" width="400" align="right" alt="Laptop and coffee illustration">
 
@@ -70,7 +80,7 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,postman,linux&perline=6&theme=dark" alt="vscode, postman, linux" />
+    <img src="https://skillicons.dev/icons?i=jest,postman,vscode,linux&perline=6&theme=dark" alt="jest, postman, vscode, linux" />
   </a>
 </p>
 
