@@ -19,7 +19,7 @@ Remote from Brazil (UTC-3), working daily in English with a US payments company.
 |---|---|---|
 | [Banco Ágil](https://github.com/PatrickEN-dev/IA-Agent-Tech-For-Humans-Back-end) | AI banking assistant. The LLM reads language, deterministic code makes every credit decision. 292 tests, 84% coverage. [Live demo](https://ia-agent-tech-for-humans-frontend.vercel.app/) | Python, FastAPI, OpenAI, Next.js |
 | [BT Barber](https://github.com/PatrickEN-dev/BT-Barber) | Multi-tenant barbershop SaaS with booking, a product store and card/Pix payments. [Live demo](https://bt-barber.vercel.app/) | Next.js, TypeScript, Prisma, PostgreSQL, Stripe |
-| [Coldmail back end](https://github.com/PatrickEN-dev/cold-mail-backend) | API for a B2B cold email product with paying customers | NestJS, PostgreSQL, Redis, BullMQ |
+| Coldmail (private) | API for a B2B cold email product with paying customers | NestJS, PostgreSQL, Redis, BullMQ |
 | ADV-IA (private) | Seven AI agents for law firms: contract drafting, contract review and legislation monitoring | LangGraph, Anthropic, RAG, n8n |
 
 ## Stack
