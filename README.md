@@ -29,46 +29,62 @@ Remote from Brazil (UTC-3), with full overlap with US Eastern hours.
 
 ## My Skills
 
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" width="400" align="right" alt="Laptop and coffee illustration">
+<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" width="360" align="right" alt="Laptop and coffee illustration">
 
 <h3>🖥️ Technologies</h3>
 
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,py,cs,html,css&perline=6&theme=dark" alt="ts, js, py, cs, html, css" />
-  </a>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/typescript-light.svg"><img src="assets/stack/typescript.svg" width="72" alt="TypeScript" title="TypeScript"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/javascript-light.svg"><img src="assets/stack/javascript.svg" width="72" alt="JavaScript" title="JavaScript"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/python-light.svg"><img src="assets/stack/python.svg" width="72" alt="Python" title="Python"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/csharp-light.svg"><img src="assets/stack/csharp.svg" width="72" alt="C#" title="C#"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/html-light.svg"><img src="assets/stack/html.svg" width="72" alt="HTML" title="HTML"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/css-light.svg"><img src="assets/stack/css.svg" width="72" alt="CSS" title="CSS"></picture>
 </p>
 
 <h3>🚀 Frameworks & Libraries</h3>
 
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,nestjs,fastapi,django,dotnet,tailwind,sass,prisma&perline=6&theme=dark" alt="react, nextjs, nodejs, nestjs, fastapi, django, dotnet, tailwind, sass, prisma" />
-  </a>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/react-light.svg"><img src="assets/stack/react.svg" width="72" alt="React" title="React"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/nextjs-light.svg"><img src="assets/stack/nextjs.svg" width="72" alt="Next.js" title="Next.js"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/nodejs-light.svg"><img src="assets/stack/nodejs.svg" width="72" alt="Node.js" title="Node.js"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/nestjs-light.svg"><img src="assets/stack/nestjs.svg" width="72" alt="NestJS" title="NestJS"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/fastapi-light.svg"><img src="assets/stack/fastapi.svg" width="72" alt="FastAPI" title="FastAPI"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/django-light.svg"><img src="assets/stack/django.svg" width="72" alt="Django" title="Django"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/dotnet-light.svg"><img src="assets/stack/dotnet.svg" width="72" alt=".NET" title=".NET"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/tailwind-light.svg"><img src="assets/stack/tailwind.svg" width="72" alt="Tailwind" title="Tailwind"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/sass-light.svg"><img src="assets/stack/sass.svg" width="72" alt="Sass" title="Sass"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/prisma-light.svg"><img src="assets/stack/prisma.svg" width="72" alt="Prisma" title="Prisma"></picture>
 </p>
 
 <h3>🗄️ Database systems</h3>
 
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&perline=6&theme=dark" alt="postgres, mysql, mongodb, redis, sqlite" />
-  </a>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/postgresql-light.svg"><img src="assets/stack/postgresql.svg" width="72" alt="PostgreSQL" title="PostgreSQL"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/mysql-light.svg"><img src="assets/stack/mysql.svg" width="72" alt="MySQL" title="MySQL"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/mongodb-light.svg"><img src="assets/stack/mongodb.svg" width="72" alt="MongoDB" title="MongoDB"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/redis-light.svg"><img src="assets/stack/redis.svg" width="72" alt="Redis" title="Redis"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/sqlite-light.svg"><img src="assets/stack/sqlite.svg" width="72" alt="SQLite" title="SQLite"></picture>
 </p>
 
 <h3>☁️ Cloud & DevOps</h3>
 
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,githubactions,git&perline=6&theme=dark" alt="aws, azure, docker, kubernetes, githubactions, git" />
-  </a>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/aws-light.svg"><img src="assets/stack/aws.svg" width="72" alt="AWS" title="AWS"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/azure-light.svg"><img src="assets/stack/azure.svg" width="72" alt="Azure" title="Azure"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/docker-light.svg"><img src="assets/stack/docker.svg" width="72" alt="Docker" title="Docker"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/kubernetes-light.svg"><img src="assets/stack/kubernetes.svg" width="72" alt="Kubernetes" title="Kubernetes"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/github-actions-light.svg"><img src="assets/stack/github-actions.svg" width="72" alt="GitHub Actions" title="GitHub Actions"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/git-light.svg"><img src="assets/stack/git.svg" width="72" alt="Git" title="Git"></picture>
 </p>
 
 <h3>🛠️ Tools</h3>
 
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=jest,postman,vscode,linux&perline=6&theme=dark" alt="jest, postman, vscode, linux" />
-  </a>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/jest-light.svg"><img src="assets/stack/jest.svg" width="72" alt="Jest" title="Jest"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/postman-light.svg"><img src="assets/stack/postman.svg" width="72" alt="Postman" title="Postman"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/vs-code-light.svg"><img src="assets/stack/vs-code.svg" width="72" alt="VS Code" title="VS Code"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack/linux-light.svg"><img src="assets/stack/linux.svg" width="72" alt="Linux" title="Linux"></picture>
 </p>
 
 <br clear="both">
@@ -83,4 +99,5 @@ Remote from Brazil (UTC-3), with full overlap with US Eastern hours.
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/outro-light.svg"><img width="100%" src="assets/outro.svg" alt=""></picture>
 
+<!-- Stack icons from github.com/tandpfun/skill-icons (MIT) -->
 <!-- 3D ideas inspired by github.com/beydemirfurkan/awesome-github-profile (MIT) -->
