@@ -1,43 +1,30 @@
-<img width="100%" src="assets/header.svg" alt="HELLO, My name is Patrick Almeida. Full Stack Engineer" />
-
-<br>
-
-💼 Full Stack Engineer with **4 years** in fintech and SaaS, now on a **US payments team**.
-<br>
-<br>
-🌎 Remote from Brazil (UTC-3), with full overlap with **US Eastern hours**.
-<br>
-<br>
-🛠️ Deep roots in backend: clean boundaries, solid contracts and systems that are built to last.
-<br>
-<br>
-🤖 Also building **AI agents** with LangGraph and RAG.
-<br>
-<br>
-
-##
-<p align="center">Feel free to get in touch with me!</p>
-
 <div align="center">
-  <a href="https://patrickendev.com/en"><img src="https://img.shields.io/badge/Portfolio-006400?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/patrick-almeida-64b897237"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="LinkedIn"></a>
-  <a href="mailto:patrickandreia2505@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="https://api.whatsapp.com/send?phone=5514991336409"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-</div>
 
-#
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg"><img width="100%" src="assets/header.svg" alt="Hello, my name is Patrick Almeida. Full Stack Engineer, AI Agents"></picture>
 
-## Results
+**Full Stack Engineer with 4 years in fintech and SaaS, now on a US payments team.**
+<br>
+Remote from Brazil (UTC-3), with full overlap with US Eastern hours.
 
-<div align="center">
-  <img width="760" src="assets/results.svg" alt="Fintech infrastructure cost, team of 3: -93%. Payment confirmation time: 5s to 0.9s. Test and deploy pipeline: 1h to 28 min. Companies on the CRM I helped build: 200+. Automated tests in my AI banking demo: 292." />
+<a href="https://patrickendev.com/en"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-portfolio-light.svg"><img src="assets/link-portfolio.svg" alt="Portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/patrick-almeida-64b897237"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-linkedin-light.svg"><img src="assets/link-linkedin.svg" alt="LinkedIn"></picture></a>
+<a href="mailto:patrickandreia2505@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-email-light.svg"><img src="assets/link-email.svg" alt="Email"></picture></a>
+<a href="https://api.whatsapp.com/send?phone=5514991336409"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-whatsapp-light.svg"><img src="assets/link-whatsapp.svg" alt="WhatsApp"></picture></a>
+
+<br>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/results-1-light.svg"><img width="376" src="assets/results-1.svg" alt="Fintech infrastructure cost -93%, in a team of 3. Payment confirmation time from 5s to 0.9s."></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/results-2-light.svg"><img width="376" src="assets/results-2.svg" alt="Test and deploy pipeline from 1h to 28 min. 200+ companies on the CRM I helped build."></picture>
+
 </div>
 
 ## Projects
 
 <div align="center">
-  <a href="https://coldmail-bg-ia-labtracker.vercel.app"><img width="376" src="assets/coldmail.svg" alt="Coldmail, B2B email SaaS in production with 3 paying clients. Next.js, NestJS, PostgreSQL" /></a>
-  <a href="https://ia-agent-tech-for-humans-frontend.vercel.app/"><img width="376" src="assets/banco-agil.svg" alt="Banco Ágil, AI assistant for a fictional bank. Python, FastAPI, Next.js. Open the live demo" /></a>
+
+<a href="https://coldmail-bg-ia-labtracker.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/coldmail-light.svg"><img width="376" src="assets/coldmail.svg" alt="Coldmail, B2B email SaaS in production with 3 paying clients. Next.js, NestJS, PostgreSQL"></picture></a>
+<a href="https://ia-agent-tech-for-humans-frontend.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/banco-agil-light.svg"><img width="376" src="assets/banco-agil.svg" alt="Banco Ágil, AI assistant for a fictional bank with 292 tests. Python, FastAPI, Next.js. Live demo"></picture></a>
+
 </div>
 
 ## My Skills
