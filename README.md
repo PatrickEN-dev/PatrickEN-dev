@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg"><img width="100%" src="assets/header.svg" alt="Hello, my name is Patrick Almeida. Full Stack Engineer, AI Agents"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/intro-light.svg"><img width="100%" src="assets/intro.svg" alt="Hello, my name is Patrick Almeida. Full Stack Engineer, AI Agents"></picture>
 
 **Full Stack Engineer with 4 years in fintech and SaaS, now on a US payments team.**
 <br>
@@ -22,8 +22,8 @@ Remote from Brazil (UTC-3), with full overlap with US Eastern hours.
 
 <div align="center">
 
-<a href="https://coldmail-bg-ia-labtracker.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/coldmail-light.svg"><img width="376" src="assets/coldmail.svg" alt="Coldmail, B2B email SaaS in production with 3 paying clients. Next.js, NestJS, PostgreSQL"></picture></a>
-<a href="https://ia-agent-tech-for-humans-frontend.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/banco-agil-light.svg"><img width="376" src="assets/banco-agil.svg" alt="Banco Ágil, AI assistant for a fictional bank with 292 tests. Python, FastAPI, Next.js. Live demo"></picture></a>
+<a href="https://coldmail-bg-ia-labtracker.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-coldmail-light.svg"><img width="376" src="assets/project-coldmail.svg" alt="Coldmail, B2B email SaaS in production with 3 paying clients. Next.js, NestJS, PostgreSQL"></picture></a>
+<a href="https://ia-agent-tech-for-humans-frontend.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-banco-agil-light.svg"><img width="376" src="assets/project-banco-agil.svg" alt="Banco Ágil, AI assistant for a fictional bank with 292 tests. Python, FastAPI, Next.js. Live demo"></picture></a>
 
 </div>
 
